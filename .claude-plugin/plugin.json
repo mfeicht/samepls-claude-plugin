@@ -1,7 +1,7 @@
 {
   "name": "samepls",
   "displayName": "SamePls",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "Plan trips, split costs and share work in rooms. With approval, send messages, publish listings, change access or permanently delete files, polls and rooms.",
   "author": {
     "name": "VIP-Studios",
@@ -17,10 +17,5 @@
     "expenses",
     "local listings",
     "shared plans"
-  ],
-  "network": {
-    "hosts": [
-      "samepls.com"
-    ]
-  }
+  ]
 }
