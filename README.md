@@ -19,7 +19,7 @@ Open the plugin in Claude, check **Connectors**, and sign in to [SamePls](https:
 
 ## What you control
 
-Ask for a draft to leave the room untouched. Check the recipients, displayed name and effect before confirming. Some changes also require a separate approval on SamePls. Posting and uploading can expose content to future members. Public listings are discoverable. Deletion of rooms, polls, files and photos can be permanent. An expense records a split. No money changes hands.
+Ask for a draft to leave the room untouched. Check the recipients, displayed name and effect before confirming. You can confirm room changes in this chat. For joint decisions each required person confirms separately. Posting and uploading can expose content to future members. Public listings are discoverable. Deletion of rooms, polls, files and photos can be permanent. An expense records a split. No money changes hands.
 
 ## Data and access
 
