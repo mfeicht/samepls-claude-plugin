@@ -7,6 +7,7 @@ Organize a weekend with friends, compare offers or hand a brief to a teammate wh
 - “What changed in my sailing room? Show pending decisions and leave my updates unread.”
 - “What could our hiking club do together in SamePls? Show me two ideas without looking up any rooms.”
 - “Plan a private weekend with a secret date vote. Draft an invitation I can paste into our group chat.”
+- “My friends are here. Show a QR code for our room if available.”
 - “I paid €48 for groceries. Show the proposed split before recording anything.”
 - “Draft a public listing for my blue hatchback. Keep my name private and let interested people contact me anonymously.”
 - “Check whether anyone is already comparing hotels. Draft a handoff for the missing research.”
@@ -17,9 +18,9 @@ Ask for a route map with photos already in your room or a private showcase with 
 
 ## Connect your account
 
-This edition uses the same server address as the SamePls directory connector. If that connector is already connected, check its account before adding another connection.
+This edition uses the same server address as the SamePls directory connector. Reuse your existing SamePls connection when the account matches. This package adds skills. Check the account before adding another connection.
 
-Open the plugin in Claude, check **Connectors**, and sign in to [SamePls](https://samepls.com/) with your own account if prompted. A free account is enough to start. Your organization may need to enable the connector. Enter room passwords only on SamePls. Claude can check the selected room, current permissions and saved result for you.
+If the required connection is missing, open **Connectors** in Claude and sign in to [SamePls](https://samepls.com/) with your own account if prompted. A free account is enough to start. Your organization may need to enable the connector. Enter room passwords only on SamePls. Claude can check the selected room, current permissions and saved result for you.
 
 ## What you control
 
